@@ -1,0 +1,28 @@
+# requirements.txt
+
+# Core utilities
+pandas
+numpy
+requests
+python-dotenv
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Machine Learning
+scikit-learn
+xgboost
+scipy
+
+# API / Backend
+fastapi
+uvicorn[standard]
+
+# Development
+pytest
+black
+ruff
+
+# Jupyter (for exploration)
+jupyter
